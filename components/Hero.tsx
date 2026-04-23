@@ -18,7 +18,8 @@ const floatingIcons = [
   { Icon: SiJavascript, color: "#F7DF1E", x: "12%", y: "78%", delay: 0.6 },
   { Icon: FaJava, color: "#E76F00", x: "84%", y: "70%", delay: 0.9 },
   { Icon: SiSpringboot, color: "#6DB33F", x: "72%", y: "12%", delay: 1.2 },
-  { Icon: SiOracle, color: "#F80000", x: "20%", y: "45%", delay: 1.5 },
+  /* Inferior central-direita — longe do headline e do cluster Java/HTML. */
+  { Icon: SiOracle, color: "#F80000", x: "68%", y: "90%", delay: 1.5 },
   { Icon: SiHtml5, color: "#E34F26", x: "78%", y: "50%", delay: 1.8 },
 ];
 

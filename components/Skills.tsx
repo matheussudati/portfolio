@@ -27,7 +27,7 @@ export function Skills() {
               <div className="glow-ring" />
               <div className="relative">
                 <div className="mb-5 flex items-start justify-between gap-4">
-                  <div>
+                  <div className="min-w-0 flex-1 pr-2">
                     <div className="mb-2 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-accent/15 to-accent-cyan/15 text-accent">
                       <i className={`bx ${cat.icon} text-2xl`} />
                     </div>
@@ -38,7 +38,7 @@ export function Skills() {
                       {cat.description}
                     </p>
                   </div>
-                  <span className="chip !text-[10px]">
+                  <span className="chip shrink-0 whitespace-nowrap !text-[10px]">
                     {cat.skills.length} itens
                   </span>
                 </div>
